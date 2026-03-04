@@ -1,0 +1,14 @@
+/* Problem with this kind of css will be if we need to name same className
+for different tags that could cause a problem */
+.inline-header{
+    color: goldenrod;
+    background-color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.outline-header{
+    color: black;
+    background-color: goldenrod;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
